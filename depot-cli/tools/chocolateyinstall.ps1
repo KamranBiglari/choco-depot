@@ -1,16 +1,16 @@
 ﻿$ErrorActionPreference = 'Stop'
 
 $toolsDir = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
-$version  = '2.103.33'
+$version  = '2.103.34'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   unzipLocation  = $toolsDir
   url            = "https://github.com/depot/cli/releases/download/v$version/depot_${version}_windows_386.zip"
-  checksum       = 'bd061a29d7ae5d2e274342861b97ad73e8fea5a3e24958e39966799d07ace370'
+  checksum       = '4fd9853ad675b18e386f60734d61d72646e01dcb91cc632ee7bce517d6049b27'
   checksumType   = 'sha256'
   url64bit       = "https://github.com/depot/cli/releases/download/v$version/depot_${version}_windows_amd64.zip"
-  checksum64     = '870fae274c7898b5d1bc2e35bf9ecf83c9cbbe0712d22c29d9bf29d9fb788edd'
+  checksum64     = '05f280cb666c47ce2686351076868333fbd45b3491899c1f4631fa6e16a61190'
   checksumType64 = 'sha256'
 }
 
