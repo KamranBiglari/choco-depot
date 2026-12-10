@@ -9,13 +9,13 @@ verified with SHA256 checksums that are pinned inside
 tools\chocolateyinstall.ps1.
 
 Upstream project: https://github.com/depot/cli
-Upstream release: https://github.com/depot/cli/releases/tag/v2.103.41
+Upstream release: https://github.com/depot/cli/releases/tag/v2.103.44
 
-URL    (windows_386):   https://github.com/depot/cli/releases/download/v2.103.41/depot_2.103.41_windows_386.zip
-SHA256 (windows_386):   48cd411772fe61a4a756550a392aa4714779ed8f4f1a9fb284222ec87349f0bd
+URL    (windows_386):   https://github.com/depot/cli/releases/download/v2.103.44/depot_2.103.44_windows_386.zip
+SHA256 (windows_386):   a718179abd019847539891eaf60be19332d7c2376455c5510eb53575fe9142ea
 
-URL    (windows_amd64): https://github.com/depot/cli/releases/download/v2.103.41/depot_2.103.41_windows_amd64.zip
-SHA256 (windows_amd64): 2847cd8c9f21bc53056d7995b489c0ac215ff2ad1ec0adbdcc9f589d72689ebd
+URL    (windows_amd64): https://github.com/depot/cli/releases/download/v2.103.44/depot_2.103.44_windows_amd64.zip
+SHA256 (windows_amd64): 02b3783e0e7afec1514a1f3fe13845c98140e3f9b28892bda9197018da6dbc12
 
 To verify the checksums yourself, download each archive from the URL above
 and run the following in PowerShell, comparing the result with the value
